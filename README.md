@@ -8,6 +8,7 @@ Personal agent skills by Zakariae Mrabet. Each skill is a folder with a `SKILL.m
 | Skill | What it does |
 | --- | --- |
 | [`i-have-autism`](skills/i-have-autism/SKILL.md) | Literal, direct, structured communication; help decoding and drafting social messages. |
+| [`obsidian-kb`](skills/obsidian-kb/SKILL.md) | Build and maintain an Obsidian knowledge base about projects and codebases: fixed layout, templates, link checker. |
 
 ## Repository layout
 
