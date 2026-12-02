@@ -1,0 +1,7 @@
+{
+  "name": "zakarm-skills",
+  "version": "1.0.0",
+  "description": "Zakariae Mrabet's personal agent skills for Claude and Codex.",
+  "author": { "name": "Zakariae Mrabet", "url": "https://github.com/zakarm" },
+  "license": "MIT"
+}
