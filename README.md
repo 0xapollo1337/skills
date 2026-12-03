@@ -9,6 +9,7 @@ Personal agent skills by Zakariae Mrabet. Each skill is a folder with a `SKILL.m
 | --- | --- |
 | [`i-have-autism`](skills/i-have-autism/SKILL.md) | Literal, direct, structured communication; help decoding and drafting social messages. |
 | [`obsidian-kb`](skills/obsidian-kb/SKILL.md) | Build and maintain an Obsidian knowledge base about projects and codebases: fixed layout, templates, link checker. |
+| [`no-ai-attribution`](skills/no-ai-attribution/SKILL.md) | Never credit an AI tool in commits, pull requests, comments, or changelogs. |
 
 ## Repository layout
 
@@ -32,7 +33,7 @@ scripts/validate.sh            # check every SKILL.md has a valid name + descrip
 ### Claude Code and Codex — option B: symlinks (3 steps)
 
 1. `git clone https://github.com/zakarm/skills.git && cd skills`
-2. `./scripts/install.sh` — links into `~/.claude/skills` (Claude Code) and `~/.agents/skills` (Codex).
+2. `./scripts/install.sh` — links into `~/.claude/skills` (Claude Code) and `~/.agents/skills` + `~/.codex/skills` (Codex).
    Use `./scripts/install.sh claude` or `./scripts/install.sh codex` for one tool only.
 3. Restart Claude Code / Codex. `git pull` updates the skills because they are symlinks.
 
